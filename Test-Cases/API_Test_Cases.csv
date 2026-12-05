@@ -1,0 +1,13 @@
+﻿Test_ID,Category,Method,Endpoint,Scenario,Expected_Status,Expected_Result,Execution_Status
+API001,Health Check,GET,/ping,Verify API availability,201,API responds successfully,Not Executed
+API002,Booking,GET,/booking,Retrieve all booking IDs,200,Array of booking records returned,Not Executed
+API003,Booking,POST,/booking,Create booking with valid JSON,200,Booking ID and booking details returned,Not Executed
+API004,Booking,GET,/booking/{id},Retrieve existing booking,200,Requested booking details returned,Not Executed
+API005,Authentication,POST,/auth,Generate token with valid credentials,200,Authentication token returned,Not Executed
+API006,Booking,PUT,/booking/{id},Update complete booking with token,200,Updated booking returned,Not Executed
+API007,Booking,PATCH,/booking/{id},Update selected booking field,200,Selected field updated,Not Executed
+API008,Booking,DELETE,/booking/{id},Delete existing booking with token,201,Booking deletion acknowledged,Not Executed
+API009,Booking,GET,/booking/{id},Retrieve deleted booking,404,Booking not found,Not Executed
+API010,Validation,POST,/booking,Submit malformed JSON,400,Request rejected with client error,Not Executed
+API011,Authentication,PUT,/booking/{id},Attempt update without valid token,403,Request rejected,Not Executed
+API012,Booking,GET,/booking/999999999,Retrieve a non-existing booking,404,Booking not found,Not Executed

@@ -1,0 +1,13 @@
+﻿Test_ID,Module,Execution_Date,Tester,Actual_Result,Status,Defect_ID,Comments
+API001,Health Check,,,,Not Executed,,Pending execution
+API002,Booking Retrieval,,,,Not Executed,,Pending execution
+API003,Booking Creation,,,,Not Executed,,Pending execution
+API004,Booking Retrieval by ID,,,,Not Executed,,Pending execution
+API005,Authentication,,,,Not Executed,,Pending execution
+API006,Full Booking Update,,,,Not Executed,,Pending execution
+API007,Partial Booking Update,,,,Not Executed,,Pending execution
+API008,Booking Deletion,,,,Not Executed,,Pending execution
+API009,Deleted Booking Validation,,,,Not Executed,,Pending execution
+API010,Invalid JSON Validation,,,,Not Executed,,Pending execution
+API011,Authorization Validation,,,,Not Executed,,Pending execution
+API012,Invalid Booking ID Validation,,,,Not Executed,,Pending execution
