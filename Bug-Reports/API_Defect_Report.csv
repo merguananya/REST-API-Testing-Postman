@@ -1,1 +1,2 @@
-﻿Defect_ID,Title,Endpoint,Steps_to_Reproduce,Expected_Result,Actual_Result,Severity,Priority,Status
+﻿
+Defect_ID,Title,Endpoint,Environment,Preconditions,Steps_to_Reproduce,Expected_Result,Actual_Result,Severity,Priority,Status
